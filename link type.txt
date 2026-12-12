@@ -1,0 +1,3 @@
+http://localhost/phpmyadmin (Database open link)
+
+http://localhost/login_system/dashboard.php (Open the website link)
